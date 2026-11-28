@@ -166,7 +166,7 @@ MLScaleLab/
 ### Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/vardhu009323/MLScaleLab.git
 cd MLScaleLab
 python -m venv .venv
 source .venv/bin/activate
