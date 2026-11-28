@@ -1,0 +1,67 @@
+{
+    "model": "Random Forest",
+    "accuracy": 0.938125,
+    "training_time": 0.876006985999993,
+    "prediction_time": 0.02263112699984049,
+    "classification_report": {
+        "GALAXY": {
+            "precision": 0.9602053915275995,
+            "recall": 0.935,
+            "f1-score": 0.94743508549715,
+            "support": 800.0
+        },
+        "QSO": {
+            "precision": 0.9069767441860465,
+            "recall": 0.8602941176470589,
+            "f1-score": 0.8830188679245283,
+            "support": 136.0
+        },
+        "STAR": {
+            "precision": 0.9190751445086706,
+            "recall": 0.9578313253012049,
+            "f1-score": 0.9380530973451328,
+            "support": 664.0
+        },
+        "accuracy": 0.938125,
+        "macro avg": {
+            "precision": 0.9287524267407722,
+            "recall": 0.9177084809827546,
+            "f1-score": 0.9228356835889371,
+            "support": 1600.0
+        },
+        "weighted avg": {
+            "precision": 0.938611903990712,
+            "recall": 0.938125,
+            "f1-score": 0.9380661819203899,
+            "support": 1600.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            748,
+            5,
+            47
+        ],
+        [
+            10,
+            117,
+            9
+        ],
+        [
+            21,
+            7,
+            636
+        ]
+    ],
+    "experiment_id": "EXP_003",
+    "dataset": "star-galaxy-quasar-classification",
+    "features": [
+        "u",
+        "g",
+        "r",
+        "i",
+        "z"
+    ],
+    "test_size": 0.2,
+    "random_state": 42
+}
